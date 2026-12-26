@@ -100,6 +100,11 @@ void crear(vector<Incidencia> &incidencias)
 	getline(cin, datos.desarrollador);
 	cout<<"ingrese las horas: ";
 	cin>>datos.horasEstimadas;
+	if (datos.horasEstimadas<=0)
+	{
+		cout<<"Las horas deber ser mayoes a 0"<<endl;
+		return;
+	}
 	incidencias.push_back(datos);
 }
 
